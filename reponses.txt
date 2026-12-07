@@ -1,0 +1,7 @@
+1. Le repertoire de travail contient les fichiers modifies. La zone de preparation contient les fichiers ajoutes avec git add. L'historique contient les modifications enregistrees avec git commit.
+
+2. git status permet de voir l'etat des fichiers avant et apres leur ajout dans la zone de preparation.
+
+3. Un message de commit clair permet de comprendre facilement les modifications effectuees.
+
+4. Git est un outil de gestion de versions. GitHub est une plateforme en ligne qui permet d'heberger et de partager des projets Git.
